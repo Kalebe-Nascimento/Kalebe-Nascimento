@@ -1,14 +1,49 @@
 ### Hi there, I'm Kalebe Nascimento! 👋
 
-I'm an enthusiastic developer with a solid foundation in computer science acquired at the Federal Institute of Fluminense, Quissamã Campus. Presently, I am furthering my academic pursuits by pursuing a Bachelor's degree in Computer Engineering at the Federal Institute of Fluminense, Campos Centro Campus.
+**Full Stack Developer & Computer Engineer** from Carapebus, RJ, Brazil 🇧🇷
 
-#### About Me 🚀
+I build systems that save people time: process automations, AI agents, integrations between platforms and KPI dashboards that help teams make decisions with data. I take projects end to end, from understanding what the business needs to modeling the database, writing the code and putting it in production.
 
-I've harbored a passion for programming from a young age, consistently refining my skills over the years. Enrolling in the technical course provided a deeper grasp of computer science. This journey extended into higher education, where I delved even further into programming and explored cutting-edge technologies.
+#### What I'm doing now 🚀
+
+- 💼 **Full Stack Developer at MRCRED**: KPI systems, RPA, REST APIs, webhooks, queues with BullMQ + Redis, deploy and CI with GitHub Actions
+- 🧪 **Developer at Inova** (partnership with IFF Campos Centro): n8n workflows with AI agents to analyze medical data from smartwatches, Python services for vital-sign devices, management dashboards and deploy on Linux and Windows Server
+- 🎓 **B.Sc. in Computer Engineering** from the Federal Institute of Fluminense (IFF), 2026, and IT Technician from IFF Quissamã
+
+#### Highlights ⚡
+
+- Built an RPA that took a process from **5 to ~30 units per hour (6x productivity)**
+- Worked on **35+ systems and services** in production
+- Built AI-powered automations and bots that freed support agents from repetitive work
+- Co-built the supervised internship system used by **all teacher-training courses at IFF Campos Centro** (Ruby on Rails + PostgreSQL)
 
 #### Technologies & Skills 💻
 
-Passionate about programming since an early age, I've honed my skills over the years. My technical background includes languages like Python, Java (Spring Boot), C, HTML, and proficiency in Bootstrap, Docker, Postman, Git, and Figma. I've worked with MySQL and PostgreSQL databases, and have experience with AWS. In the security realm, I'm well-versed in JWT and Spring Security. My goal is to make a positive impact through technology.
+**Languages:** TypeScript, JavaScript, Python, Java, Ruby, Dart, C, SQL
+**Back-end:** Node.js, Fastify, ElysiaJS, Spring Boot, Ruby on Rails, REST APIs, webhooks, BullMQ
+**Front-end & mobile:** Astro, TanStack, HTML, CSS, Bootstrap, Flutter, Expo
+**Data:** PostgreSQL, MySQL, Redis, Supabase, Firebase, Power BI
+**Automation & AI:** n8n, RPA, AI agents (crewAI), LLMs
+**DevOps & tools:** Docker, Linux, Windows Server, Nginx, Git, GitHub Actions, AWS, Postman, Figma
+
+<div>
+  <img alt="TypeScript" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg">
+  <img alt="Node.js" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg">
+  <img alt="Python" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">
+  <img alt="Java" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">
+  <img alt="Spring" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg">
+  <img alt="Ruby" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg">
+  <img alt="Flutter" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg">
+  <img alt="PostgreSQL" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg">
+  <img alt="MySQL" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg">
+  <img alt="Redis" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg">
+  <img alt="Supabase" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg">
+  <img alt="Firebase" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg">
+  <img alt="Docker" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg">
+  <img alt="Linux" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg">
+  <img alt="Git" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg">
+  <img alt="Figma" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg">
+</div>
 
 ##
 
@@ -26,25 +61,12 @@ Passionate about programming since an early age, I've honed my skills over the y
 
 ##
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Kalebe-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Kalebe-Java" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg">
-  <img align="center" alt="Kalebe-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Kalebe-Bootstrap" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-original.svg">
-  <img align="center" alt="Kalebe-Docker" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg">
-  <img align="center" alt="Kalebe-Figma" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg">
-  <img align="center" alt="Kalebe-Postgresql" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="Kalebe-Mysql" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Kalebe-Spring" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original.svg">
-  <img align="center" alt="Kalebe-Mysql" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg">
-  <img align="center" alt="Kalebe-Mysql" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg">
-  <img align="center" alt="Kalebe-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
-
-##
-
 <img alt="github-snake" src="https://raw.githubusercontent.com/Kalebe-Nascimento/Kalebe-Nascimento/main/github-snake.svg" />
 
 ##
 
-Feel free to connect for collaboration or simply to drop a friendly greeting! 👍
+#### Let's connect 🤝
+
+🌐 [kalebenascimento.com.br](https://kalebenascimento.com.br) · 💼 [LinkedIn](https://www.linkedin.com/in/kalebe-do-nascimento-sousa-3140b6243/) · ✉️ kalebeinfo@gmail.com
+
+Feel free to reach out for collaboration or just to say hi! 👍
